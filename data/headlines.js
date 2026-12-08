@@ -614,6 +614,24 @@ window.HEADLINES = [
     url: "https://thenationaldesk.com/news/americas-news-now/toddler-star-ms-rachel-named-finalist-for-antisemite-of-the-year-amid-gaza-advocacy-stopantisemitism-tucker-carlson"
   },
   {
+    id: "r-092",
+    type: "real",
+    displayHeadline: "Israel Releases West Bank-Themed Version of ‘Grand Theft Auto’",
+    originalHeadline: "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+    wasModified: true,
+    publisher: "Al Jazeera",
+    url: "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians"
+  },
+  {
+    id: "r-093",
+    type: "real",
+    displayHeadline: "Swiss Government Proposes Prescribing Cocaine to Crack Addicts",
+    originalHeadline: "Geneva plans cocaine prescription trial for crack addicts",
+    wasModified: true,
+    publisher: "Swiss Info",
+    url: "https://www.swissinfo.ch/eng/various/geneva-is-trialling-the-prescription-of-cocaine-for-crack-addicts/92452363"
+  },
+  {
     id: "o-001",
     type: "onion",
     displayHeadline: "Trump Boasts Tariffs A Huge Success At Making Things Expensive",
@@ -941,5 +959,19 @@ window.HEADLINES = [
     displayHeadline: "New Florida Bill Allows Guns To Start Businesses",
     publisher: "The Onion",
     url: "https://theonion.com/new-florida-bill-allows-guns-to-start-businesses-1850523619"
+  },
+  {
+    id: "o-051",
+    type: "onion",
+    displayHeadline: "Mike Johnson Claims He Was Target Of Temptation Attempt",
+    publisher: "The Onion",
+    url: "https://theonion.com/mike-johnson-claims-he-was-target-of-temptation-attempt/"
+  },
+  {
+    id: "o-052",
+    type: "onion",
+    displayHeadline: "Gavin Newsom Spends Thanksgiving Volunteering At Homeless Encampment Sweep",
+    publisher: "The Onion",
+    url: "https://theonion.com/gavin-newsom-spends-thanksgiving-volunteering-at-homeless-encampment-sweep/"
   },
 ];

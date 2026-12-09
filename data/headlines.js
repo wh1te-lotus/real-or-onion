@@ -400,7 +400,7 @@ window.HEADLINES = [
   {
     id: "r-067",
     type: "real",
-    displayHeadline: "Man Rescued From Taliban Refuses To Believe Believe Donald Trump Is President",
+    displayHeadline: "Man Rescued From Taliban Refuses To Believe Donald Trump Is President",
     originalHeadline: "Man rescued from Taliban didn't believe Donald Trump was President",
     wasModified: true,
     publisher: "Newsweek",

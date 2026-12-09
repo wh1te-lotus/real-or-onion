@@ -634,7 +634,7 @@ window.HEADLINES = [
   {
     id: "r-094",
     type: "real",
-    displayHeadline: "Self-proclaimed ‘non-offending pedophile’ interrupts local Wikipedia conference with suicide threats",
+    displayHeadline: "Self-Proclaimed ‘Non-Offending Pedophile’ Interrupts Local Wikipedia Conference With Suicide Threats",
     originalHeadline: "Armed man wearing 'non-offending pedophile' sign storms stage at NYC Wikipedia conference",
     wasModified: true,
     publisher: "NBC News",

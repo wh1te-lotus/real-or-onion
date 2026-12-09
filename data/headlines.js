@@ -454,7 +454,7 @@ window.HEADLINES = [
   {
     id: "r-073",
     type: "real",
-    displayHeadline: "ICE Chief Insists Agency Nothing Like Naziss Because They’re Just Following Orders",
+    displayHeadline: "ICE Chief Insists Agency Nothing Like Nazis Because They’re Just Following Orders",
     originalHeadline: "ICE Director: ICE Can't Be Compared To Nazis Since We're Just Following Orders",
     wasModified: true,
     publisher: "Newsweek",

@@ -632,6 +632,15 @@ window.HEADLINES = [
     url: "https://www.swissinfo.ch/eng/various/geneva-is-trialling-the-prescription-of-cocaine-for-crack-addicts/92452363"
   },
   {
+    id: "r-094",
+    type: "real",
+    displayHeadline: "Self-proclaimed ‘non-offending pedophile’ interrupts local Wikipedia conference with suicide threats",
+    originalHeadline: "Armed man wearing 'non-offending pedophile' sign storms stage at NYC Wikipedia conference",
+    wasModified: true,
+    publisher: "NBC News",
+    url: "https://www.nbcnews.com/news/us-news/armed-man-upends-nyc-wikipedia-conference-rcna238250"
+  },
+  {
     id: "o-001",
     type: "onion",
     displayHeadline: "Trump Boasts Tariffs A Huge Success At Making Things Expensive",

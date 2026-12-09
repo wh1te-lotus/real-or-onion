@@ -13,7 +13,7 @@ window.HEADLINES = [
   {
     id: "r-002",
     type: "real",
-    displayHeadline: "One-Year-Old Told To File Asylum Application",
+    displayHeadline: "Immigration Judge Instructs One-Year-Old To File Asylum Application",
     originalHeadline: "Judge to Baby: File an Asylum Application",
     wasModified: true,
     publisher: "House Judiciary hearing document",
@@ -22,7 +22,7 @@ window.HEADLINES = [
   {
     id: "r-003",
     type: "real",
-    displayHeadline: "Kash Patel Suggests UFC Train FBI Agents",
+    displayHeadline: "Kash Patel Proposes Having UFC Fighters Train FBI Agents",
     originalHeadline: "FBI awarding UFC exclusive agreement to train agents",
     wasModified: true,
     publisher: "Reuters",
@@ -31,7 +31,7 @@ window.HEADLINES = [
   {
     id: "r-004",
     type: "real",
-    displayHeadline: "U.S. Army Starts Practicing Digging Mass Graves",
+    displayHeadline: "U.S. Army Commences Drills On Digging Mass Battlefield Graves",
     originalHeadline: "US Army Starts Practicing Digging Mass Battlefield Graves",
     wasModified: true,
     publisher: "Newsweek",
@@ -67,7 +67,7 @@ window.HEADLINES = [
   {
     id: "r-008",
     type: "real",
-    displayHeadline: "Hegseth Reads Fake Bible Verse From Pulp Fiction",
+    displayHeadline: "Hegseth Quotes Fake 'Pulp Fiction' Bible Verse As Scripture",
     originalHeadline: "Pentagon chief Pete Hegseth reads fake Bible verse from Pulp Fiction",
     wasModified: true,
     publisher: "Al Jazeera",
@@ -85,7 +85,7 @@ window.HEADLINES = [
   {
     id: "r-010",
     type: "real",
-    displayHeadline: "Hegseth Announces U.S. Military Will Test Service Members’ Testosterone Levels",
+    displayHeadline: "Hegseth Announces Mandatory Testosterone Testing Across U.S. Military",
     originalHeadline: "U.S. military will test service members’ testosterone levels, Pete Hegseth says",
     wasModified: true,
     publisher: "NBC News",
@@ -94,7 +94,7 @@ window.HEADLINES = [
   {
     id: "r-011",
     type: "real",
-    displayHeadline: "Pentagon Invites YouTube Influencers The Paul Brothers To Speak To Troops",
+    displayHeadline: "Pentagon Taps Paul Brothers To Deliver Crucial Tactical Guidance To U.S. Troops",
     originalHeadline: "Pentagon invites Paul Brothers, YouTube influencers, to speak to troops",
     wasModified: true,
     publisher: "Task & Purpose",
@@ -103,7 +103,7 @@ window.HEADLINES = [
   {
     id: "r-012",
     type: "real",
-    displayHeadline: "Hegseth Refuses to Meet Bearded Troops During South Korea Trip",
+    displayHeadline: "Hegseth Declines Audience With Bearded Service Members On South Korea Trip",
     originalHeadline: "Hegseth won’t meet troops with beards during South Korea trip",
     wasModified: true,
     publisher: "Task & Purpose (via Yahoo)",
@@ -112,7 +112,7 @@ window.HEADLINES = [
   {
     id: "r-014",
     type: "real",
-    displayHeadline: "Pentagon Clears DHS To Test Heat Ray Weapon For Use At Border",
+    displayHeadline: "Pentagon Clears DHS To Test Heat Ray Weapon For Use Along U.S. Border",
     originalHeadline: "Pentagon grants DHS permission to test heat ray weapon for potential use at border",
     wasModified: true,
     publisher: "CNN",
@@ -121,7 +121,7 @@ window.HEADLINES = [
   {
     id: "r-015",
     type: "real",
-    displayHeadline: "Hegseth Describes U.S. War In Iran As Gift To The World",
+    displayHeadline: "Hegseth Describes U.S. War In Iran As 'Gift To The World'",
     originalHeadline: "Hegseth calls U.S. war in Iran a ‘gift to the world’",
     wasModified: true,
     publisher: "PBS NewsHour",
@@ -130,7 +130,7 @@ window.HEADLINES = [
   {
     id: "r-016",
     type: "real",
-    displayHeadline: "RFK Jr. Reveals He Used To Snort Cocaine Off Toilet Seats",
+    displayHeadline: "RFK Jr. Shares Fond Memories Of Snorting Cocaine Off Toilet Seats",
     originalHeadline: "‘I used to snort cocaine off toilet seats,’ RFK Jr. tells podcast",
     wasModified: true,
     publisher: "Scripps News",
@@ -139,7 +139,7 @@ window.HEADLINES = [
   {
     id: "r-017",
     type: "real",
-    displayHeadline: "RFK Laments Decline in Teen Sperm Count",
+    displayHeadline: "RFK Jr. Sounds Alarm Over Declining Teen Sperm Counts",
     originalHeadline: "RFK Jr uses platform during Trump event to go on rant about teenager’s sperm",
     wasModified: true,
     publisher: "The Independent",
@@ -148,7 +148,7 @@ window.HEADLINES = [
   {
     id: "r-018",
     type: "real",
-    displayHeadline: "RFK Jr. Links Circumcision To Autism",
+    displayHeadline: "RFK Jr. Unveils Groundbreaking New Theory Linking Circumcision To Autism",
     originalHeadline: "RFK Jr. pushes connection between circumcision and autism",
     wasModified: true,
     publisher: "SAN",
@@ -166,7 +166,7 @@ window.HEADLINES = [
   {
     id: "r-021",
     type: "real",
-    displayHeadline: "Trump Argues Diet Soda Kills Cancer Cells Because It Kills Grass",
+    displayHeadline: "Trump Cites Diet Soda’s Damaging Effect On Lawn Grass As Proof It Destroys Cancer",
     originalHeadline: "Dr. Oz Reveals Trump’s Alarming Diet Coke Delusion",
     wasModified: true,
     publisher: "Daily Beast",
@@ -184,7 +184,7 @@ window.HEADLINES = [
   {
     id: "r-023",
     type: "real",
-    displayHeadline: "RFK Jr. Claims He’s Never Seen A 70-Year-Old Man With Full-Blown Autism",
+    displayHeadline: "RFK Jr. Claims He’s Never Seen A 70-Year-Old Man With Autism",
     originalHeadline: "FactChecking RFK Jr.’s Children’s Health Defense Keynote",
     wasModified: true,
     publisher: "FactCheck.org",
@@ -193,7 +193,7 @@ window.HEADLINES = [
   {
     id: "r-024",
     type: "real",
-    displayHeadline: "Kash Patel Thought Trump Fired Him Last Week",
+    displayHeadline: "Kash Patel Spends Entire Week Operating Under Mistaken Belief Trump Fired Him",
     originalHeadline: "Kash Patel Reportedly Thought Trump Fired Him Last Week and Had a Total ‘Freak-Out’",
     wasModified: true,
     publisher: "Mediaite",
@@ -274,7 +274,7 @@ window.HEADLINES = [
   {
     id: "r-045",
     type: "real",
-    displayHeadline: "Trump Devotes 12 Minutes Of Campaign Rally To Detailed Recollection Of Arnold Palmer’s Genitalia",
+    displayHeadline: "Trump Spends 12 Minutes At Rally Offering Thorough Tribute To Arnold Palmer’s Anatomy",
     originalHeadline: "Trump raises eyebrows after crude 12-minute anecdote about Arnold Palmer’s manhood",
     wasModified: true,
     publisher: "The Independent (via AOL)",
@@ -283,7 +283,7 @@ window.HEADLINES = [
   {
     id: "r-046",
     type: "real",
-    displayHeadline: "Trump Praises MAGA Rapper’s 'Beautiful A**'",
+    displayHeadline: "Trump Halts Campaign Speech To Commend Rapper’s Rear End",
     originalHeadline: "Trump Thirsts Over MAGA Rapper’s ‘Beautiful A**’ at Rally",
     wasModified: true,
     publisher: "Daily Beast",
@@ -292,7 +292,7 @@ window.HEADLINES = [
   {
     id: "r-047",
     type: "real",
-    displayHeadline: "Trump Praises Jon Husted’s Muscular Butt",
+    displayHeadline: "Trump Offers Candid Assessment Of Jon Husted’s Glute Development",
     originalHeadline: "Trump Says Jon Husted’s Butt Is “Like a Pile of Muscle”",
     wasModified: true,
     publisher: "PoliAlert",
@@ -319,7 +319,7 @@ window.HEADLINES = [
   {
     id: "r-052",
     type: "real",
-    displayHeadline: "Trump Says He’d Rather Be Electrocuted Than Eaten By Shark",
+    displayHeadline: "Trump Decides Death By Electrocution Preferable To Death By Shark",
     originalHeadline: "Trump says he’d rather be electrocuted than eaten by a shark in bizarre rant",
     wasModified: true,
     publisher: "The Independent (via Yahoo)",
@@ -337,7 +337,7 @@ window.HEADLINES = [
   {
     id: "r-059",
     type: "real",
-    displayHeadline: "Trump Declares Deems Killing Endangered Wildlife Okay If It Was An Accident",
+    displayHeadline: "Trump Administration Rules Accidental Slaughter Of Endangered Wildlife Within Spirit Of Conservation",
     originalHeadline: "Killing endangered wildlife is legal if they aren’t the target, new Trump rule says",
     wasModified: true,
     publisher: "AP",
@@ -346,7 +346,7 @@ window.HEADLINES = [
   {
     id: "r-060",
     type: "real",
-    displayHeadline: "ICE Wants To Know Everyone Who Bought Certain Green Beanie From REI",
+    displayHeadline: "ICE Demands Records Of Every Customer Who Bought Specific Green REI Beanie",
     originalHeadline: "ICE Wants to Know Everyone Who Bought a Certain Green Beanie From REI",
     wasModified: true,
     publisher: "Wired",
@@ -355,7 +355,7 @@ window.HEADLINES = [
   {
     id: "r-062",
     type: "real",
-    displayHeadline: "CBP Workers Used Government Databases To Spy On Exes, Crushes, Colleagues",
+    displayHeadline: "Border Agents Turn Federal Surveillance Databases Into Personal Crush-Tracking Tool",
     originalHeadline: "CBP Workers Allegedly Used Government Databases to Spy on Exes, Crushes, and Colleagues",
     wasModified: true,
     publisher: "Wired",
@@ -364,7 +364,7 @@ window.HEADLINES = [
   {
     id: "r-063",
     type: "real",
-    displayHeadline: "DHS Hiring Bounty Hunters To Find, Photograph Homes Of Deported People Abroad",
+    displayHeadline: "DHS Contracts Bounty Hunters To Track Down And Photograph Deportees’ Foreign Homes",
     originalHeadline: "DHS Is Hiring Bounty Hunters to Find and Photograph Deported People’s Homes Abroad",
     wasModified: true,
     publisher: "Wired",
@@ -382,7 +382,7 @@ window.HEADLINES = [
   {
     id: "r-065",
     type: "real",
-    displayHeadline: "Herschel Walker Says He Wants To Be Werewolf, Not Vampire",
+    displayHeadline: "Herschel Walker Declares Allegiance To Werewolves Over Vampires In Campaign Speech",
     originalHeadline: "Herschel Walker says in rambling speech he wants to be ‘werewolf, not vampire’",
     wasModified: true,
     publisher: "The Guardian (mirror)",
@@ -400,7 +400,7 @@ window.HEADLINES = [
   {
     id: "r-067",
     type: "real",
-    displayHeadline: "Man Rescued From Taliban Didn’t Believe Donald Trump Was President",
+    displayHeadline: "Man Rescued From Taliban Refuses To Believe Believe Donald Trump Is President",
     originalHeadline: "Man rescued from Taliban didn't believe Donald Trump was President",
     wasModified: true,
     publisher: "Newsweek",
@@ -409,7 +409,7 @@ window.HEADLINES = [
   {
     id: "r-068",
     type: "real",
-    displayHeadline: "Black Mirror Creator Says World Too Bleak Right Now For Season 6",
+    displayHeadline: "Black Mirror Creator Declares World Too Bleak Right Now For Season 6",
     originalHeadline: "‘Black Mirror’ Creator Says the World Is Too Bleak Right Now for Season 6 to Happen",
     wasModified: true,
     publisher: "Indie Wire",
@@ -418,7 +418,7 @@ window.HEADLINES = [
   {
     id: "r-069",
     type: "real",
-    displayHeadline: "Trump Dedicates Golf Trophy To Hurricane Victims",
+    displayHeadline: "Trump Offers Golf Trophy To Hurricane Victims In Gesture Of Solidarity",
     originalHeadline: "Trump dedicates golf trophy to hurricane victims",
     wasModified: true,
     publisher: "The Hill",
@@ -427,7 +427,7 @@ window.HEADLINES = [
   {
     id: "r-070",
     type: "real",
-    displayHeadline: "Sheriff Suggests Atlanta Shooting Suspect Was Fed Up, Had Really Bad Day",
+    displayHeadline: "Sheriff Attributes Mass Shooting To Suspect Simply Having A Really Bad Day",
     originalHeadline: "Sheriff says Atlanta shooting suspect was “fed up” and had a “really bad day”",
     wasModified: true,
     publisher: "Revolt",
@@ -436,7 +436,7 @@ window.HEADLINES = [
   {
     id: "r-071",
     type: "real",
-    displayHeadline: "Texas School District Removes Bible After New Law Bans Sexually Explicit Content",
+    displayHeadline: "Texas School District Pulls Bible From Shelves Under New Ban On Explicit Content",
     originalHeadline: "Bible removed from Texas school district after law banning 'sexually explicit' content 'backfires'",
     wasModified: true,
     publisher: "The Mirror",
@@ -445,7 +445,7 @@ window.HEADLINES = [
   {
     id: "r-072",
     type: "real",
-    displayHeadline: "Many Americans Surprised To Learn Biden Not On Ballot",
+    displayHeadline: "Millions of Americans Shocked To Learn Biden Not On Ballot",
     originalHeadline: "Did Joe Biden Drop Out' Google Searches Spike on Election Night, Suggesting Many Americans Had No Idea He Wasn't Running",
     wasModified: true,
     publisher: "The Latin Times",
@@ -454,7 +454,7 @@ window.HEADLINES = [
   {
     id: "r-073",
     type: "real",
-    displayHeadline: "ICE Director Says Agency Can’t Be Compared To Nazis Because They’re Just Following Orders",
+    displayHeadline: "ICE Chief Insists Agency Nothing Like Naziss Because They’re Just Following Orders",
     originalHeadline: "ICE Director: ICE Can't Be Compared To Nazis Since We're Just Following Orders",
     wasModified: true,
     publisher: "Newsweek",
@@ -472,7 +472,7 @@ window.HEADLINES = [
   {
     id: "r-076",
     type: "real",
-    displayHeadline: "Hegseth Accidentally Sends War Plans To Journalist",
+    displayHeadline: "Hegseth Accidentally Texts War Plans To Journalist",
     originalHeadline: "Pete Hegseth Sent Secret War Plans to Journalist by Accident: Report",
     wasModified: true,
     publisher: "Newsweek",
@@ -490,7 +490,7 @@ window.HEADLINES = [
   {
     id: "r-078",
     type: "real",
-    displayHeadline: "Oklahoma City Jailers Face Cruelty Charge For Playing ‘Baby Shark’ On Loop",
+    displayHeadline: "Jailers Charged With Cruelty After Playing ‘Baby Shark’ On Loop",
     originalHeadline: "OKC jailers face cruelty charge; playing 'Baby Shark' on loop is 'inhuman,' prosecutor says",
     wasModified: true,
     publisher: "Tusla World",
@@ -499,7 +499,7 @@ window.HEADLINES = [
   {
     id: "r-079",
     type: "real",
-    displayHeadline: "Pro-Life Catholic Priest: 'At Least Pedophilia Doesn’t Kill Anyone'",
+    displayHeadline: "Catholic Priest Argues Pedophilia Preferable To Abortion Because It Doesn't Kill Anyone",
     originalHeadline: "Catholic priest says \"pedophilia doesn't kill anyone\" after barring pro-abortion lawmakers from communion",
     wasModified: true,
     publisher: "Newsweek",
@@ -508,7 +508,7 @@ window.HEADLINES = [
   {
     id: "r-080",
     type: "real",
-    displayHeadline: "San Francisco Suspends Cannabis Tax So Dispensaries Can Compete With Drug Dealers",
+    displayHeadline: "San Francisco Suspends Cannabis Tax In Bid To Help Dispensaries Compete With Drug Dealers",
     originalHeadline: "San Francisco suspends cannabis tax to help dispensaries compete with drug dealers",
     wasModified: true,
     publisher: "The National Desk",
@@ -526,7 +526,7 @@ window.HEADLINES = [
   {
     id: "r-082",
     type: "real",
-    displayHeadline: "China Bans Justin Bieber To ‘Purify’ Nation",
+    displayHeadline: "Chinese Authorities Ban Justin Bieber In Effort To 'Purify' Nation",
     originalHeadline: "Justin Bieber banned from China in order to 'purify' nation",
     wasModified: true,
     publisher: "The Telegraph",
@@ -535,7 +535,7 @@ window.HEADLINES = [
   {
     id: "r-083",
     type: "real",
-    displayHeadline: "Trump’s Executive Order Accidentally Makes Entire Country Female",
+    displayHeadline: "Trump Executive Order Accidentally Reclassifies Entire U.S. Population As Female",
     originalHeadline: "Did Trump's executive order just make everyone in the U.S. female?",
     wasModified: true,
     publisher: "Mashable",
@@ -571,7 +571,7 @@ window.HEADLINES = [
   {
     id: "r-087",
     type: "real",
-    displayHeadline: "DOGE Refuses To Replace Museum’s HVAC After ChatGPT Flags It As DEI",
+    displayHeadline: "DOGE Halts Museum HVAC Replacement After ChatGPT Flags Air System As DEI",
     originalHeadline: "DOGE cancelled a $349,000 grant to replace a museum’s HVAC after ChatGPT flagged it as DEI, court documents show",
     wasModified: true,
     publisher: "Fortune",
@@ -625,7 +625,7 @@ window.HEADLINES = [
   {
     id: "r-093",
     type: "real",
-    displayHeadline: "Swiss Government Proposes Prescribing Cocaine to Crack Addicts",
+    displayHeadline: "Swiss Officials Propose Prescribing Cocaine to Crack Addicts",
     originalHeadline: "Geneva plans cocaine prescription trial for crack addicts",
     wasModified: true,
     publisher: "Swiss Info",
